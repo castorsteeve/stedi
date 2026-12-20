@@ -1,23 +1,13 @@
 # Purpose of this Folder
 
-This folder should contain public project starter code.
-
-Upload the directories to your S3 bucket and use them to create your Glue tables.
-
-When you have completed this project, your S3 bucket should have the following directory structure:
+This folder contains D609 STEDI submission files.
 
 ```
-customer/
-- landing/
-- trusted/
-- curated/
-accelerometer/
-- landing/
-- trusted/
-step_trainer/
-- landing/
-- trusted/
-- curated/
+python scripts:
+    customer_trusted_to_curated.py,machine_learning_curated.py,customer_landing_to_trusted.py, accelerometer_landing_to_trusted.py, and step_trainer_trusted.py 
+SQL scripts:
+    customer_landing.sql, accelerometer_landing.sql, and step_trainer_landing.sql
+Screen shots:
+    landing, trusted, and curated zone screenshots    
 ```
 
-**Note:** `step_trainer/curated/` contains the data files for the `machine_learning_curated` table.
